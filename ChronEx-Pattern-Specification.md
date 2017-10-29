@@ -59,12 +59,12 @@ Link_Clicked{3,5}
 
 **Negated Selector**
 
-A negated selector will match any event next in the list if it is not the specified events. it is denoted with a ^ 
+A negated selector will match any event next in the list if it is not the specified events. it is denoted with a ! 
 
-Example: This pattern will match any link click that is not immedialty followed with a page load (unless the seesion ended)
+Example: This pattern will match any link click that is not immediately followed with a page load (unless the session ended)
 ~~~
 Link_Clicked
-^Page_Load
+!Page_Load
 ~~~
 
 ***Groups***
@@ -73,9 +73,9 @@ Groups allow you to group selectors together for logical operations. unlike rege
 
 Groups are always indented with the beginning braces inline with the elements above and the group contents indented with at least one tab or space
 
-**And group**
+**Group**
 
-An and group starts with a open pare and closes with a close paren. The group will only match if the full sequence of the group matches
+Agroup starts with a open pare and closes with a close paren. The group will only match if the full sequence of the group matches
 
 Example: This pattern will match a sequence of events of page_load and then 2 linked_clicks
 ~~~
@@ -86,20 +86,20 @@ Example: This pattern will match a sequence of events of page_load and then 2 li
 )
 ~~~
 
-**Or group**
+**Alteration (or) group**
 
-An or group starts with a open curly brace and ends with a close curly brace. The group will match if any of the selectors match
+An or group starts with a open [ brace and ends with a close ] brace. The group will match if any of the selectors match
 
-Example: This pattern will match a Page_load followed either by a Link_clicked and then immediatly a Page_unload or followed by a add_to_cart. Note the sub and group
+Example: This pattern will match a Page_load followed either by a Link_clicked and then immediately a Page_unload or followed by a add_to_cart. Note the sub and group
 ~~~
 Page_Load
-{
+[
   (
     Link_Clicked
     Page_Unload
    )
    Add_To_Cart
-}
+]
 ~~~
 
 **Negating a group**
@@ -109,7 +109,7 @@ Similar to a selector a group can be negated by prefacing its opening bracket wi
 Example: this pattern will match a Page_Load that is not immediately followed by a Link_Cliked or a Add_to_Cart
 ~~~
 Page_Load
-^{
+![
   Link_Clicked
   Add_to_Cart
-}
+]
