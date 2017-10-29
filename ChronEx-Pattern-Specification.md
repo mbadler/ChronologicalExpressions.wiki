@@ -75,7 +75,7 @@ Groups are always indented with the beginning braces inline with the elements ab
 
 **Group**
 
-Agroup starts with a open pare and closes with a close paren. The group will only match if the full sequence of the group matches
+A group starts with a open pare and closes with a close paren. The group will only match if the full sequence of the group matches
 
 Example: This pattern will match a sequence of events of page_load and then 2 linked_clicks
 ~~~
@@ -101,7 +101,7 @@ Page_Load
    Add_To_Cart
 ]
 ~~~
-__Note: The pattern engine will be Eager, which means that the or expression will be short circuited, the first pattern that matches in the alteration group will be extracted, so care should be taken to order the selectors correctly 
+_Note: The pattern engine will be Eager, which means that the or expression will be short circuited, the first pattern that matches in the alteration group will be extracted, so care should be taken to order the selectors correctly_ 
 
 
 **Negating a group**
