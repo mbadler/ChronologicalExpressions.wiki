@@ -101,6 +101,8 @@ Page_Load
    Add_To_Cart
 ]
 ~~~
+__Note: The pattern engine will be Eager, which means that the or expression will be short circuited, the first pattern that matches in the alteration group will be extracted, so care should be taken to order the selectors correctly 
+
 
 **Negating a group**
 
