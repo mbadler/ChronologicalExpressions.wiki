@@ -14,13 +14,13 @@ The reference implementation will be written in .net core c#
 
 ## Releases
 
-### 0.1 The Foundation (In progress)
+### 0.1 The Foundation (Completed)
 
 This is a the basic foundational work to get the concept up and running.
 
 **Features**
 
-This release will support reading a IEnumerable of Events and will support specific named selectors and wildcard selectors.
+This release will support reading a IEnumerable of Events and will support specific named selectors and wildcard selectors. IsMatch and MatchCount methods are provided
 
 _Implementation Notes_
 
