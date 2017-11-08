@@ -115,3 +115,36 @@ Page_Load
   Link_Clicked
   Add_to_Cart
 ]
+~~~
+
+***Captures***
+
+Similar to regex you can specify that an element should be captured on match. ChronEx only supports named captures and will not capture groups by default. You can capture a single event both top level and within groups. You can also capture a group.
+
+To specify a element is to be captured you append the selector with #_CaptureName_:
+
+
+Example: this pattern will match a Page_Load that is immediately followed by a Add_to_cart, Additionally the add_to_cart will be captured and returned with capture name ADDTOCART 
+
+~~~
+Page_Load
+#ADDTOCART:Add_to_Cart
+~~~
+
+You can also specify named captures on a negated selectors.
+
+Example: this pattern will match a Page_Load that is not immediately followed by a Add_to_cart, Additionally the event after the pageload will be captured and returned with capture name NOTADDTOCART 
+
+~~~
+Page_Load
+!#NOTADDTOCART:Add_to_Cart
+~~~
+
+**Group Captures**
+
+You can specify a capture on a group in which case the first event within the group to satisfy the group logic will be captured.
+
+For And groups: If the group matches this will be the first event in the group
+For Or groups: This will be the first item that satisfies the short circuit condition
+
+
