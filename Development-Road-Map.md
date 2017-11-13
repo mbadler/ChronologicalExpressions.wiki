@@ -54,3 +54,18 @@ _Implementation Notes_
 
 The AST will become a real tree as nested groups are going to be allowed. Additionally the Tokenizer and Parser are going to upgraded to deal with nested groupings.  The runner will change slightly to be able to deal with nested groups   
 
+***
+
+### 0.4 Negations and Or groups (Planning)
+
+Will add or groups and negations
+
+**Features**
+
+This will complete what release started with or groups , additionally we will add negations (!)
+
+_Implementation Notes_
+
+Nothing yet 
+
+
