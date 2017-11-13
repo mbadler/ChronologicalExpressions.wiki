@@ -28,9 +28,9 @@ This release is very raw and has a very primitive parser , the parser just split
 
 ***
 
-### 0.2 Regex (Planning)
+### 0.2 Regex (Completed)
 
-Will add a selector that is defined as a regex to match event names
+Will add a selector that is defined as a regex to match event names. Also added the capability to single quote a selector 
 
 **Features**
 
@@ -38,11 +38,11 @@ The Main change in this release will be to allow the addition of an element that
 
 _Implementation Notes_
 
-The AST and Runner will not change much however this release will require the creation of the Tokenizer to allow the parsing of the regex 
+The AST and Runner will not change much however this release will require the creation of the Lexer and Tokenizer to allow the parsing of the regex 
 
 ***
 
-### 0.3 Groups (Planning)
+### 0.3 Groups (Development)
 
 Will add And groups
 
@@ -52,5 +52,5 @@ This feature will add the ability to group selectors into And groups by surround
 
 _Implementation Notes_
 
-The AST will become a real tree as nested groups are going to be allowed. Additionally the Tokenizer and Parser are going to upgraded to deal with nested groupings. We will also introduce the Linker at this point to read the token stream and link it into the AST. The runner will change slightly to be able to deal with nested groups   
+The AST will become a real tree as nested groups are going to be allowed. Additionally the Tokenizer and Parser are going to upgraded to deal with nested groupings.  The runner will change slightly to be able to deal with nested groups   
 
