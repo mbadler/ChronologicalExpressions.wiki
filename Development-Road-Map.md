@@ -42,27 +42,29 @@ The AST and Runner will not change much however this release will require the cr
 
 ***
 
+_Note: Change in development plan = groups are pushed out for now_
+
 ### 0.3 Groups (Development)
 
-Will add And groups
+Adding Negations
 
 **Features**
 
-This feature will add the ability to group selectors into And groups by surrounding them with parens
+This feature will add the ability to specify that a selector is a negating selector by prepending a ! to the selector
 
 _Implementation Notes_
 
-The AST will become a real tree as nested groups are going to be allowed. Additionally the Tokenizer and Parser are going to upgraded to deal with nested groupings.  The runner will change slightly to be able to deal with nested groups   
+The AST will become a real tree as the negated token will contain children. Additionally the Tokenizer and Parser are going to upgraded to deal with nested groupings.  The runner will change slightly to be able to deal with nested groups   
 
 ***
 
-### 0.4 Negations and Or groups (Planning)
+### 0.4 Quantifiers (Planning)
 
-Will add or groups and negations
+Will add regex style quantifiers to selectors
 
 **Features**
 
-This will complete what release started with or groups , additionally we will add negations (!)
+Selectors will be able to specify quantities of event instances that need to match them 
 
 _Implementation Notes_
 
