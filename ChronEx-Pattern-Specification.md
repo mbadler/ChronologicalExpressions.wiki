@@ -23,6 +23,20 @@ For example this selector will match the Page_Loaded event as is
 Page_loaded
 ~~~
 
+**Quoted Selector**
+
+A direct selector for complex event names with characters that would otherwise be invalid . the selector is surrounded with single quotes
+
+For example this selector will match an event called Click (First)
+~~~
+'Click (First)'
+~~~
+
+You can include a single quote in the selector by escaping with a slash. stand alone forward slashes don't need to be escaped
+~~~
+'Bob\'s Event\s'
+~~~ 
+
 
 **Wildcard Selector**
 
