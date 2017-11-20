@@ -44,7 +44,7 @@ The AST and Runner will not change much however this release will require the cr
 
 _Note: Change in development plan = groups are pushed out for now_
 
-### 0.3 Groups (Development)
+### 0.3 Groups (Completed)
 
 Adding Negations
 
@@ -58,9 +58,9 @@ The AST will become a real tree as the negated token will contain children. Addi
 
 ***
 
-### 0.4 Quantifiers (Planning)
+### 0.4 Quantifiers (In Progress)
 
-Will add regex style quantifiers to selectors
+Will add regex style quantifiers to selectors, additionally wadding automatic capturing of events that match using the Matches function
 
 **Features**
 
