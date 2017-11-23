@@ -58,7 +58,7 @@ The AST will become a real tree as the negated token will contain children. Addi
 
 ***
 
-### 0.3.1 Matches and Query Editor (In Progress)
+### 0.3.1 Matches and Query Editor (Completed)
 
 This was a mini release that surfaced the matches method (implementation was completed in 0.3 but there was no public method for it). Additionally I added a simple query editor application to enable exploration of datasets and help explore use cases for patterns and highlight ways for the patterns to evolve 
 
