@@ -44,7 +44,7 @@ The AST and Runner will not change much however this release will require the cr
 
 _Note: Change in development plan = groups are pushed out for now_
 
-### 0.3 Groups (Completed)
+### 0.3 Negations (Completed)
 
 Adding Negations
 
@@ -58,6 +58,12 @@ The AST will become a real tree as the negated token will contain children. Addi
 
 ***
 
+### 0.3.1 Matches and Query Editor (In Progress)
+
+This was a mini release that surfaced the matches method (implementation was completed in 0.3 but there was no public method for it). Additionally I added a simple query editor application to enable exploration of datasets and help explore use cases for patterns and highlight ways for the patterns to evolve 
+
+***
+
 ### 0.4 Quantifiers (In Progress)
 
 Will add regex style quantifiers to selectors, additionally wadding automatic capturing of events that match using the Matches function
@@ -68,6 +74,8 @@ Selectors will be able to specify quantities of event instances that need to mat
 
 _Implementation Notes_
 
-Nothing yet 
+The parser will need to change to use a stack based approach to deal with all the different scope types and layers
+The tokenizer will need to be able to tokenize numbers
+Statement parsing will get much more complex because we need to be able to account for the differing segments of a statement
 
 
