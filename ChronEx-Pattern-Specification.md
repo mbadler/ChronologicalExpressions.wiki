@@ -66,6 +66,39 @@ Page_Unloaded
 
 Similar to regex , a selector can have a quantifier that will match only if the event match the quantity specified
 
+___NOTE:___ All quantifiers are considered "Lazy"
+
+***Symbol Quantifiers***
+
+Symbol quantifiers use a 1 char symbol to specify the quantity of events that need to match
+
+The following quantifiers are supported:
+
+| Symbol | Description |
+| ------ | ----------- |
+| *      | Matches 0 or more events |
+| +      | Matches at least 1 event |
+| ?      | Matches only if there is non or at most 1 events |
+
+Example: This pattern will only match a linkclicked event if it happens at least once (but it may happen more then once)
+
+~~~
+Link_Clicked+
+~~~
+
+***Numeric Quantifiers***
+
+Numeric quantifiers match based on a provided amounts of events.
+
+Numeric Quantifiers are expressed in the following format:
+
+| Quantifier | Description |
+| --- | --- |
+| {_X_} | Match exactly _X_ events |
+| {,_X_} | Match from 0 up to _X_ events |
+| {_X_,} | Match at leat _X_ events |
+| {_X_,_Y_} | Match at least _X_ but no more then _Y_ events |
+
 Example: This pattern will only match a linkclicked event that happens at least 3 but not more than 5 times in a row
 ~~~
 Link_Clicked{3,5}
