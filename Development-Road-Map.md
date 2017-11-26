@@ -55,7 +55,7 @@ Adding a return signal to the tracker / ast interface to indicate to continue wi
 
 ***
 
-### 0.5 Numeric Quantifiers (In Progress)
+### 0.5 Numeric Quantifiers (Planning)
 
 Will add regex style numberic quantifiers to selectors, 
 
