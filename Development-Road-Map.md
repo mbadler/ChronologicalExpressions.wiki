@@ -39,22 +39,35 @@ This was a mini release that surfaced the matches method (implementation was com
 
 ## Upcoming Releases
 
-### 0.4 Quantifiers (In Progress)
+### 0.4 Symbol Quantifiers (In Progress)
 
-Will add regex style quantifiers to selectors, additionally wadding automatic capturing of events that match using the Matches function
+Will add regex style symbol quantifiers symbol to selectors, 
 
 **Features**
 
-Selectors will be able to specify quantities of event instances that need to match them 
+Selectors will be able to specify a symbol quantifier. The following symbols will be available *,+,? . Quantifiers are considered lazy
 
 _Implementation Notes_
 
-The parser will need to change to use a stack based approach to deal with all the different scope types and layers
-The tokenizer will need to be able to tokenize numbers
-Statement parsing will get much more complex because we need to be able to account for the differing segments of a statement
+Will keep the current naive statement splitting parser. Adding Lexer and AST for the symbol quantifiers
+Adding a state bag to trackers so that the AST classes can remain stateless
+Adding a return signal to the tracker / ast interface to indicate to continue with this element or to immediately pass this event on to the next element
 
 ***
 
+### 0.5 Numeric Quantifiers (In Progress)
+
+Will add regex style numberic quantifiers to selectors, 
+
+**Features**
+
+Selectors will be able to specify a numericquantifier. The quantifier will be in the format of {x,y}
+
+_Implementation Notes_
+
+None Yet
+
+***
 
 ## Past Releases
 
