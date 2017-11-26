@@ -76,9 +76,9 @@ The following quantifiers are supported:
 
 | Symbol | Description |
 | ------ | ----------- |
-| *      | Matches 0 or more events |
+| *      | Matches 0 or more events, if there are any events then they are captured if there aren't any then nothing s captured |
 | +      | Matches at least 1 event but will capture all matching events |
-| ?      | Matches only if there is non or at most 1 events |
+| ?      | Matches only if there is non or at most 1 events, if there is one event then it is captured |
 
 Example: This pattern will only match a linkclicked event if it happens at least once (but it may happen more then once)
 
