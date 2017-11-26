@@ -184,7 +184,7 @@ Example: this pattern will match a Page_Load that is not immediately followed by
 
 ~~~
 Page_Load
-!#NOTADDTOCART:Add_to_Cart
+#NOTADDTOCART:!Add_to_Cart
 ~~~
 
 **Group Captures**
