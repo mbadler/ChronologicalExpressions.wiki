@@ -17,7 +17,7 @@ The reference implementation will be written in .net core c#
 ## Current Release
 
 
-### 0.4 Symbol Quantifiers (In Progress)
+### 0.4 Symbol Quantifiers (Completed)
 
 Will add regex style symbol quantifiers symbol to selectors, 
 
