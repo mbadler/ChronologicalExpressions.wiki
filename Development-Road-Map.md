@@ -36,8 +36,21 @@ Adding a return signal to the tracker / ast interface to indicate to continue wi
 
 ## Upcoming Releases
 
+### 0.5 Non Capture Flag (In Progress)
 
-### 0.5 Numeric Quantifiers (In Progress)
+Adding a - flag to ignore the capture for events, 
+
+**Features**
+
+a minus ( - ) symbol prepended to a selector will cause the events that match that to be ignored and not captured
+
+_Implementation Notes_
+
+need to add a mechanism for the tracker to tell the runner to not capture a specific event 
+
+***
+
+### 0.6 Numeric Quantifiers (Planning)
 
 Will add regex style numeric quantifiers to selectors, 
 
