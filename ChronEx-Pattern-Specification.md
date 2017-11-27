@@ -62,6 +62,18 @@ Page_Loaded
 Page_Unloaded
 ~~~
 
+**Capturing**
+
+By default any event that matches a selector will be captured to the match result , You can specify that the events match by a specific selector not be captured to the output by prepending the selector with a minus symbol ( - )
+
+Example: If we had a list of events that started with a Start event and ended with a End Event and we wanted to only find matching Start and End events but we did not want capture all of the events in between. 
+
+~~~
+Start
+-!End*
+End
+~~~
+
 **Selector Quantifiers**
 
 Similar to regex , a selector can have a quantifier that will match only if the event match the quantity specified
