@@ -16,28 +16,6 @@ The reference implementation will be written in .net core c#
 
 ## Current Release
 
-### 0.3 Negations (Completed)
-
-Adding Negations
-
-**Features**
-
-This feature will add the ability to specify that a selector is a negating selector by prepending a ! to the selector
-
-_Implementation Notes_
-
-The AST will become a real tree as the negated token will contain children. Additionally the Tokenizer and Parser are going to upgraded to deal with nested groupings.  The runner will change slightly to be able to deal with nested groups   
-
-
-
-### 0.3.1 Matches and Query Editor (Completed)
-
-This was a mini release that surfaced the matches method (implementation was completed in 0.3 but there was no public method for it). Additionally I added a simple query editor application to enable exploration of datasets and help explore use cases for patterns and highlight ways for the patterns to evolve 
-
-***
-
-
-## Upcoming Releases
 
 ### 0.4 Symbol Quantifiers (In Progress)
 
@@ -55,17 +33,21 @@ Adding a return signal to the tracker / ast interface to indicate to continue wi
 
 ***
 
-### 0.5 Numeric Quantifiers (Planning)
 
-Will add regex style numberic quantifiers to selectors, 
+## Upcoming Releases
+
+
+### 0.5 Numeric Quantifiers (In Progress)
+
+Will add regex style numeric quantifiers to selectors, 
 
 **Features**
 
-Selectors will be able to specify a numericquantifier. The quantifier will be in the format of {x,y}
+Selectors will be able to specify a numeric quantifier. The quantifier will be in the format of {x,y}
 
 _Implementation Notes_
 
-None Yet
+Will need to rewrite the parser remove the naive statement splitting and use a buffering parser because of the multiple token used in the numeric quantifier
 
 ***
 
@@ -99,5 +81,21 @@ The AST and Runner will not change much however this release will require the cr
 
 ***
 
-_Note: Change in development plan = groups are pushed out for now_
+### 0.3 Negations (Completed)
+
+Adding Negations
+
+**Features**
+
+This feature will add the ability to specify that a selector is a negating selector by prepending a ! to the selector
+
+_Implementation Notes_
+
+The AST will become a real tree as the negated token will contain children. Additionally the Tokenizer and Parser are going to upgraded to deal with nested groupings.  The runner will change slightly to be able to deal with nested groups   
+
+
+
+### 0.3.1 Matches and Query Editor (Completed)
+
+This was a mini release that surfaced the matches method (implementation was completed in 0.3 but there was no public method for it). Additionally I added a simple query editor application to enable exploration of datasets and help explore use cases for patterns and highlight ways for the patterns to evolve 
 
