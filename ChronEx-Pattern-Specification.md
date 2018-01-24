@@ -145,6 +145,19 @@ Example: This pattern will match a sequence of events of page_load and then 2 li
 )
 ~~~
 
+A group is an element so a group can have a capture specifier and a quantifier, groups can also be nested
+
+Example: This pattern will match a Page_load and then at least 1 group of either a Link_clicked or Button_clicked which are not captured followed by a page_load
+~~~
+Page_Load
+(
+  -[
+     Link_clicked
+     Button_clicked
+   ]{1,3}
+   Page_Load
+)+
+~~~
 **Alteration (or) group**
 
 An or group starts with a open [ brace and ends with a close ] brace. The group will match if any of the selectors match
@@ -160,7 +173,7 @@ Page_Load
    Add_To_Cart
 ]
 ~~~
-_Note: The pattern engine will be Eager, which means that the or expression will be short circuited, the first pattern that matches in the alteration group will be extracted, so care should be taken to order the selectors correctly_ 
+_Note: The pattern engine will perform a "Depth First" search on the element so if you have nested groups withing the or, the engine will first process the first item in the list to determine if its a match before moving on to the next item in the Or group_ 
 
 
 **Negating a group**
