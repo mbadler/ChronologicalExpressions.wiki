@@ -112,7 +112,7 @@ Will keep the current naive statement splitting parser. Adding Lexer and AST for
 Adding a state bag to trackers so that the AST classes can remain stateless
 Adding a return signal to the tracker / ast interface to indicate to continue with this element or to immediately pass this event on to the next element
 
-### 0.5 Non Capture Flag (In Progress)
+### 0.5 Non Capture Flag (Completed)
 
 Adding a - flag to ignore the capture for events, 
 
