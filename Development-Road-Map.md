@@ -16,41 +16,7 @@ The reference implementation will be written in .net core c#
 
 ## Current Release
 
-
-### 0.4 Symbol Quantifiers (Completed)
-
-Will add regex style symbol quantifiers symbol to selectors, 
-
-**Features**
-
-Selectors will be able to specify a symbol quantifier. The following symbols will be available *,+,? . Quantifiers are considered lazy
-
-_Implementation Notes_
-
-Will keep the current naive statement splitting parser. Adding Lexer and AST for the symbol quantifiers
-Adding a state bag to trackers so that the AST classes can remain stateless
-Adding a return signal to the tracker / ast interface to indicate to continue with this element or to immediately pass this event on to the next element
-
-***
-
-
-## Upcoming Releases
-
-### 0.5 Non Capture Flag (In Progress)
-
-Adding a - flag to ignore the capture for events, 
-
-**Features**
-
-a minus ( - ) symbol prepended to a selector will cause the events that match that to be ignored and not captured
-
-_Implementation Notes_
-
-need to add a mechanism for the tracker to tell the runner to not capture a specific event 
-
-***
-
-### 0.6 Numeric Quantifiers (Planning)
+### 0.6 Numeric Quantifiers (Completed)
 
 Will add regex style numeric quantifiers to selectors, 
 
@@ -61,6 +27,26 @@ Selectors will be able to specify a numeric quantifier. The quantifier will be i
 _Implementation Notes_
 
 Will need to rewrite the parser remove the naive statement splitting and use a buffering parser because of the multiple token used in the numeric quantifier
+
+
+
+***
+
+
+## Upcoming Releases
+
+
+### 0.7 And Groups (Planning)
+
+Parentheses will allow you to specify a group of and statements 
+
+**Features**
+
+
+
+_Implementation Notes_
+
+
 
 ***
 
@@ -112,3 +98,30 @@ The AST will become a real tree as the negated token will contain children. Addi
 
 This was a mini release that surfaced the matches method (implementation was completed in 0.3 but there was no public method for it). Additionally I added a simple query editor application to enable exploration of datasets and help explore use cases for patterns and highlight ways for the patterns to evolve 
 
+### 0.4 Symbol Quantifiers (Completed)
+
+Will add regex style symbol quantifiers symbol to selectors, 
+
+**Features**
+
+Selectors will be able to specify a symbol quantifier. The following symbols will be available *,+,? . Quantifiers are considered lazy
+
+_Implementation Notes_
+
+Will keep the current naive statement splitting parser. Adding Lexer and AST for the symbol quantifiers
+Adding a state bag to trackers so that the AST classes can remain stateless
+Adding a return signal to the tracker / ast interface to indicate to continue with this element or to immediately pass this event on to the next element
+
+### 0.5 Non Capture Flag (In Progress)
+
+Adding a - flag to ignore the capture for events, 
+
+**Features**
+
+a minus ( - ) symbol prepended to a selector will cause the events that match that to be ignored and not captured
+
+_Implementation Notes_
+
+need to add a mechanism for the tracker to tell the runner to not capture a specific event 
+
+***
