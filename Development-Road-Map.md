@@ -30,16 +30,6 @@ Allows for simple (non nested groups) OR group expressions,
 ## Upcoming Releases
 
 
-### 0.7 And Groups (Planning)
-
-Parentheses will allow you to specify a group of and statements 
-
-**Features**
-
-
-
-_Implementation Notes_
-
 
 
 ***
@@ -119,3 +109,13 @@ _Implementation Notes_
 need to add a mechanism for the tracker to tell the runner to not capture a specific event 
 
 ***
+### 0.7 And Groups (Completed)
+
+Parentheses will allow you to specify a group of and statements 
+
+**Features**
+
+
+
+_Implementation Notes_
+
