@@ -16,17 +16,11 @@ The reference implementation will be written in .net core c#
 
 ## Current Release
 
-### 0.6 Numeric Quantifiers (Completed)
+### 0.8 Simple OR groups (Completed)
 
-Will add regex style numeric quantifiers to selectors, 
+Allows for simple (non nested groups) OR group expressions, 
 
-**Features**
 
-Selectors will be able to specify a numeric quantifier. The quantifier will be in the format of {x,y}
-
-_Implementation Notes_
-
-Will need to rewrite the parser remove the naive statement splitting and use a buffering parser because of the multiple token used in the numeric quantifier
 
 
 
