@@ -147,6 +147,10 @@ Example: This pattern will match a sequence of events of page_load and then 2 li
 
 A group is an element so a group can have a capture specifier and a quantifier, groups can also be nested
 
+
+Note: At this time negated And Groups are not supported
+
+
 Example: This pattern will match a Page_load and then at least 1 group of either a Link_clicked or Button_clicked which are not captured followed by a page_load
 ~~~
 Page_Load
